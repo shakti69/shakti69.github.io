@@ -43,6 +43,26 @@ const quickLinksList = [
     },
   },
   {
+    id: 'darkmusic-web',
+    title: 'DarkMusic Web Player',
+    version: 'Live Web App',
+    platform: 'Browser Streaming',
+    category: 'Web Music Player',
+    accent: 'rgb(225, 29, 72)',
+    description:
+      'Stream your DarkMusic library directly in any web browser with synchronized lyrics, high-fidelity playback, and sleek dark aesthetics.',
+    primaryAction: {
+      label: 'Open DarkMusic Web Player',
+      href: 'https://130-210-50-47.sslip.io/',
+      icon: 'arrow-right',
+    },
+    secondaryAction: {
+      label: 'GitHub Repo',
+      href: 'https://github.com/shakti69/DarkMusic',
+      icon: 'github',
+    },
+  },
+  {
     id: 'darkedge-ai',
     title: 'DarkEdge AI',
     version: 'v1.20.9 (Latest)',
